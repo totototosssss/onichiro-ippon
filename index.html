@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ja"><head><meta name="robots" content="noindex,nofollow,noarchive">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="theme-color" content="#080913"><meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="description" content="鬼ちろ流、使える技は突きひとつ。紅葉の水上舞台で五人の剣士に挑む、一人称の3D剣道ゲーム。">
+<title>鬼ちろの突き一本</title>
+<link rel="icon" href="./icon.svg"><link rel="stylesheet" href="screen.css">
+</head><body>
+<canvas id="arena"></canvas><div id="shade"></div><div id="flash"></div>
+<main id="title">
+ <div class="menu">
+  <h1><img src="./logo.svg" alt="鬼ちろ"><span>の 突 き 一 本</span></h1>
+  <button class="primary" id="start">五人抜き</button>
+  <div class="secondary"><button id="rush">一分勝負</button><button id="practice">自由稽古</button></div>
+  <div class="links"><button id="how">遊び方</button><button id="record">戦績</button></div>
+ </div>
+</main>
+<div id="top">
+ <button class="icon" id="audio" aria-label="音の切替"><svg viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3z" fill="currentColor"/><path id="waves" d="M16 9q3 3 0 6M19 6q6 6 0 12"/><path id="mute" d="M17 9l5 6m0-6-5 6"/></svg></button>
+ <button class="icon" id="full" aria-label="全画面"><svg viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m6 0h5v-5"/></svg></button>
+ <button class="icon" id="pause" aria-label="一時停止" hidden><svg viewBox="0 0 24 24"><path d="M9 5v14m6-14v14" stroke-width="3"/></svg></button>
+</div>
+<div id="hud" hidden>
+ <div id="score"><div><span>鬼ちろ</span><b id="myPts"></b></div><strong id="round"></strong><div><span id="opp"></span><b id="theirPts"></b></div></div>
+ <div id="stamina"><i></i></div>
+ <div id="target"></div>
+ <div id="threat"><svg viewBox="0 0 76 76"><circle cx="38" cy="38" r="33" stroke-width="2" stroke="#f7643a" fill="#1b0e11de"/><circle id="dial" cx="38" cy="38" r="33" stroke="#ffe0a0" stroke-width="4" fill="none" stroke-dasharray="207.35" transform="rotate(-90 38 38)"/></svg><b></b><span></span></div>
+ <div id="prompt"></div>
+ <div id="announcement"><small></small><strong></strong><span></span></div>
+ <div id="control">
+  <div id="movePad"><div id="stick"></div><span>前</span><span>左</span><span>右</span><span>後</span></div>
+  <div id="distance"></div>
+  <div id="rightPad">
+   <div class="def" id="up">上段<small>面・突</small></div>
+   <div id="strike">突</div>
+   <div class="def" id="down">下段<small>小手・胴</small></div>
+  </div>
+ </div>
+</div>
+<section id="overlay" hidden><article id="panel"></article></section>
+<div id="load"><img src="./logo.svg" alt="鬼ちろ"><div><i></i></div><p>支度中</p></div>
+<script src="game.js"></script>
+</body></html>
